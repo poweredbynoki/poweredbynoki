@@ -20,6 +20,7 @@ In college I took a Database Management class, and it felt like finally getting 
 - 🩺 **Combat Medic (68W)**, California Army National Guard, and a nationally registered EMT
 - 🎓 **BA, Business Administration (Information Systems)**, magna cum laude
 - 🧠 Built **Brain Buddy**, a productivity app used in several countries
+- 🛡️ **Like the logo in my profile picture?** It's my personal brand. The cross stands for care and my roots in military medicine. [See the brand book →](https://sites.google.com/view/nuhadesigns/brand-book)
 
 **Ask me about:** why a city's ambulance clock and a 911 caller's clock disagree by almost 20 points.
 
