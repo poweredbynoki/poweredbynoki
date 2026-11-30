@@ -4,7 +4,7 @@
 <a href="https://nuha-g-portfolio.netlify.app"><img src="https://img.shields.io/badge/Portfolio-B4586A?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/nuha-garnica"><img src="https://img.shields.io/badge/LinkedIn-5F7F6B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://public.tableau.com/app/profile/nuha.garnica"><img src="https://img.shields.io/badge/Tableau_Public-B07D2B?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau Public"></a>
-<a href="https://nuha-g-portfolio.netlify.app/Nuha_Garnica_Resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-33272A?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Résumé"></a>
+<a href="https://github.com/poweredbynoki/poweredbynoki/blob/main/Nuha%20Garnica%20Resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-33272A?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Résumé"></a>
 </p>
 
 <table>
@@ -53,7 +53,7 @@ Python · SQL in DuckDB · DataSF API · Parquet · Tableau
 <td width="50%" valign="top">
 <a href="https://nuha-g-portfolio.netlify.app/coop-capstone"><img src="https://nuha-g-portfolio.netlify.app/project-transit.jpg" width="100%" alt="BART train crossing in front of the San Francisco skyline"></a>
 <h3>🚆 Bay Area Transit</h3>
-Ridership came back after COVID. Did the money? Led a 7-person team across BART, SFMTA and AC Transit. Farebox recovery fell from <b>44.8% to 20.4%</b>.<br><br>
+Ridership came back after COVID. Did the money? Audited 2018 to 2025 ridership, fares and operating costs for BART, SFMTA and AC Transit. Farebox recovery fell from <b>44.8% to 20.4%</b> as costs rose about <b>3.5x</b>.<br><br>
 <a href="https://nuha-g-portfolio.netlify.app/coop-capstone">Case study →</a>
 </td>
 <td width="50%" valign="top">
@@ -73,7 +73,7 @@ Why were new users leaving my own app before their first task? A GA4 funnel foun
 <td width="50%" valign="top">
 <a href="https://nuha-g-portfolio.netlify.app/invisible-meter"><img src="https://nuha-g-portfolio.netlify.app/project-invisible-meter-card.jpg" width="100%" alt="Illustrated poster: Your AI bill in 2026, what you actually pay"></a>
 <h3>💸 Invisible Meter</h3>
-What does an AI API call really cost? Priced three vendors and found up to a <b>49x</b> cost swing for the same job. Shipped as a live estimator.<br><br>
+What does an AI API call really cost? Priced OpenAI, Anthropic and Google: flagship output prices varied <b>2.5x</b> ($12 to $30 per million tokens), and batch and caching discounts cut costs <b>50% to 90%</b>. Shipped as a live estimator.<br><br>
 <a href="https://nuha-g-portfolio.netlify.app/invisible-meter">Case study →</a> · <a href="https://nuha-g-portfolio.netlify.app/invisible-meter">Live tool →</a>
 </td>
 </tr>
