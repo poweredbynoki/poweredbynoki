@@ -12,14 +12,14 @@
 <td width="32%" valign="top"><img src="https://nuha-g-portfolio.netlify.app/hero-image.jpg" alt="Nuha Garnica" width="100%"></td>
 <td valign="top">
 
-### I came to data the long way around.
+### I got the manual after I had already started.
 
-As a combat medic, I learned to make calls with incomplete information. Later, working in operations, I kept finding that the useful answer was sitting in data nobody had pulled together yet. So I started pulling it together.
+In college I took a Database Management class, and it felt like finally getting the manual for something I had been doing on instinct. Now I do it on purpose.
 
 - 📊 **Data Analytics Fellow** at COOP Careers, San Francisco
 - 🩺 **Combat Medic (68W)**, California Army National Guard, and a nationally registered EMT
 - 🎓 **BA, Business Administration (Information Systems)**, magna cum laude
-- 🧠 Built **Brain Buddy**, a productivity app for people with executive dysfunction, used in several countries
+- 🧠 Built **Brain Buddy**, a productivity app used in several countries
 
 **Ask me about:** why a city's ambulance clock and a 911 caller's clock disagree by almost 20 points.
 
